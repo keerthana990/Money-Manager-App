@@ -1,0 +1,122 @@
+.container {
+  padding: 30px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+h1,
+h2 {
+  color: #475569;
+}
+.profile-section {
+  background-image: url('https://assets.ccbp.in/frontend/react-js/money-manager/money-manager-bg.png');
+  background-size: cover;
+  padding: 55px;
+  border-radius: 10px;
+}
+.profile-section span {
+  color: #0b69ff;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 576px) {
+  .prefile-section h1,
+  p {
+    font-size: medium;
+  }
+}
+@media screen and (min-width: 992px) {
+  .container {
+    padding-right: 200px;
+    padding-left: 200px;
+  }
+}
+@media screen and (min-width: 1200px) {
+  .container {
+    padding-right: 400px;
+    padding-left: 400px;
+  }
+}
+
+/* transactionItem */
+
+.transactionItem {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 20px;
+}
+.transactionItem-left,
+.transactionItem-right {
+  border: #7e858e 1px solid;
+  border-radius: 10px;
+}
+.transactionItem-left {
+  width: 40%;
+  padding: 40px;
+}
+.transactionItem-right {
+  width: 60%;
+}
+.add-button {
+  background-color: #0b69ff;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  padding: 10px;
+  align-items: center;
+  width: 60px;
+}
+.input {
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: solid 1px #cbd5e1;
+  width: 80%;
+  padding: 10px;
+  outline: none;
+}
+select.input {
+  display: block;
+}
+@media screen and (max-width: 576px) {
+  .transactionItem {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .transactionItem-left {
+    width: 100%;
+    padding: 20px;
+  }
+  .transactionItem-right {
+    width: 100%;
+    padding: 10px;
+  }
+}
+.history-container {
+  border: solid 1px #cbd5e1;
+  padding: 10px;
+}
+.transactions-header {
+  display: flex;
+  justify-content: space-between;
+  list-style-type: none;
+  border-bottom: 1px solid #cbd5e1;
+  border-top: 1px solid #cbd5e1;
+  border-right: 1px solid #cbd5e1;
+  border-left: 1px solid #cbd5e1;
+  margin-right: 20px;
+  padding-right: 10px;
+  padding-left: 10px;
+}
+
+ul {
+  list-style-type: none;
+}
+.header-text {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 20px;
+  width: 60%;
+}

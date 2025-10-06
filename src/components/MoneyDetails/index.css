@@ -1,0 +1,77 @@
+.moneyDetails-container {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.moneyDetails-container img {
+  width: 70px;
+  height: 70px;
+  margin-right: 15px;
+}
+.moneyDetail-balance {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #ecfccb;
+  border: solid 1px #84cc16;
+  border-radius: 10px;
+  align-items: center;
+  padding: 10px;
+  width: 30%;
+  justify-content: center;
+}
+.moneyDetail-income {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #cffafe;
+  border: solid 1px #06b6d4;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  width: 30%;
+}
+.moneyDetail-expenses {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: #ede9fe;
+  border: solid 1px #7c3aed;
+  border-radius: 10px;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  width: 30%;
+}
+.moneyDetails {
+  display: flex;
+  flex-direction: column;
+  margin: 0px;
+  justify-content: center;
+}
+.moneyDetails p {
+  margin: 0%;
+}
+
+@media screen and (max-width: 575px) {
+  * {
+    font-size: small;
+  }
+
+  .moneyDetails-container,
+  .moneyDetail-balance,
+  .moneyDetail-expenses,
+  .moneyDetail-income {
+    flex-wrap: wrap;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+@media screen and (min-width: 576px) and (max-width: 767px) {
+  .moneyDetails-container img {
+    width: 40px;
+    height: 40px;
+    margin-right: 5px;
+  }
+}
+.money {
+  font-size: large;
+}
